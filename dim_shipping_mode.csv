@@ -1,0 +1,5 @@
+shipping_mode,scheduled_days,sla_target_otd
+Standard Class,4,0.95
+Second Class,2,0.95
+First Class,1,0.95
+Same Day,0,0.95

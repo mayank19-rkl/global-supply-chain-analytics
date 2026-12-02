@@ -1,0 +1,113 @@
+product_id,product_name,category,list_price,unit_cost
+1000,Cleats Item 1,Cleats,30.65,17.72
+1001,Cleats Item 2,Cleats,90.75,72.95
+1002,Cleats Item 3,Cleats,20.86,16.15
+1003,Cleats Item 4,Cleats,48.5,30.01
+1004,Cleats Item 5,Cleats,79.64,47.72
+1005,Cleats Item 6,Cleats,71.44,58.43
+1006,Cleats Item 7,Cleats,93.67,63.34
+1007,Cleats Item 8,Cleats,53.93,33.59
+1008,Cleats Item 9,Cleats,23.21,15.43
+1009,Men's Footwear Item 1,Men's Footwear,58.51,44.13
+1010,Men's Footwear Item 2,Men's Footwear,89.12,62.18
+1011,Men's Footwear Item 3,Men's Footwear,60.75,38.45
+1012,Men's Footwear Item 4,Men's Footwear,68.91,52.45
+1013,Men's Footwear Item 5,Men's Footwear,111.32,76.13
+1014,Men's Footwear Item 6,Men's Footwear,348.44,274.44
+1015,Women's Apparel Item 1,Women's Apparel,76.6,42.96
+1016,Women's Apparel Item 2,Women's Apparel,38.58,27.81
+1017,Women's Apparel Item 3,Women's Apparel,94.07,78.28
+1018,Women's Apparel Item 4,Women's Apparel,33.81,22.06
+1019,Women's Apparel Item 5,Women's Apparel,41.47,34.53
+1020,Women's Apparel Item 6,Women's Apparel,35.5,27.0
+1021,Women's Apparel Item 7,Women's Apparel,62.24,45.58
+1022,Indoor/Outdoor Games Item 1,Indoor/Outdoor Games,31.37,18.91
+1023,Indoor/Outdoor Games Item 2,Indoor/Outdoor Games,84.86,49.42
+1024,Indoor/Outdoor Games Item 3,Indoor/Outdoor Games,33.72,27.35
+1025,Indoor/Outdoor Games Item 4,Indoor/Outdoor Games,38.67,28.54
+1026,Indoor/Outdoor Games Item 5,Indoor/Outdoor Games,50.24,35.98
+1027,Indoor/Outdoor Games Item 6,Indoor/Outdoor Games,113.25,63.11
+1028,Indoor/Outdoor Games Item 7,Indoor/Outdoor Games,56.62,39.93
+1029,Indoor/Outdoor Games Item 8,Indoor/Outdoor Games,139.88,111.3
+1030,Fishing Item 1,Fishing,237.46,139.93
+1031,Fishing Item 2,Fishing,241.65,168.84
+1032,Fishing Item 3,Fishing,140.53,83.98
+1033,Fishing Item 4,Fishing,131.87,97.58
+1034,Fishing Item 5,Fishing,562.08,468.37
+1035,Fishing Item 6,Fishing,400.5,268.51
+1036,Fishing Item 7,Fishing,242.57,143.67
+1037,Fishing Item 8,Fishing,129.01,75.2
+1038,Water Sports Item 1,Water Sports,132.47,84.87
+1039,Water Sports Item 2,Water Sports,302.63,209.8
+1040,Water Sports Item 3,Water Sports,387.41,264.15
+1041,Water Sports Item 4,Water Sports,480.42,338.2
+1042,Water Sports Item 5,Water Sports,64.68,45.11
+1043,Water Sports Item 6,Water Sports,324.07,219.69
+1044,Water Sports Item 7,Water Sports,204.79,172.02
+1045,Water Sports Item 8,Water Sports,74.18,44.7
+1046,Water Sports Item 9,Water Sports,108.35,63.76
+1047,Camping & Hiking Item 1,Camping & Hiking,116.67,91.52
+1048,Camping & Hiking Item 2,Camping & Hiking,117.6,74.75
+1049,Camping & Hiking Item 3,Camping & Hiking,106.86,90.03
+1050,Camping & Hiking Item 4,Camping & Hiking,62.33,50.99
+1051,Camping & Hiking Item 5,Camping & Hiking,206.66,126.99
+1052,Camping & Hiking Item 6,Camping & Hiking,137.28,108.94
+1053,Camping & Hiking Item 7,Camping & Hiking,244.91,177.75
+1054,Cardio Equipment Item 1,Cardio Equipment,123.37,74.9
+1055,Cardio Equipment Item 2,Cardio Equipment,205.56,123.08
+1056,Cardio Equipment Item 3,Cardio Equipment,232.84,187.45
+1057,Cardio Equipment Item 4,Cardio Equipment,121.74,84.87
+1058,Cardio Equipment Item 5,Cardio Equipment,162.25,123.07
+1059,Cardio Equipment Item 6,Cardio Equipment,174.73,97.6
+1060,Cardio Equipment Item 7,Cardio Equipment,80.52,46.17
+1061,Cardio Equipment Item 8,Cardio Equipment,240.25,137.8
+1062,Shop By Sport Item 1,Shop By Sport,38.36,24.14
+1063,Shop By Sport Item 2,Shop By Sport,76.54,53.62
+1064,Shop By Sport Item 3,Shop By Sport,48.84,33.51
+1065,Shop By Sport Item 4,Shop By Sport,34.33,22.95
+1066,Shop By Sport Item 5,Shop By Sport,40.97,31.93
+1067,Shop By Sport Item 6,Shop By Sport,33.53,21.67
+1068,Shop By Sport Item 7,Shop By Sport,30.26,19.61
+1069,Shop By Sport Item 8,Shop By Sport,19.44,13.23
+1070,Shop By Sport Item 9,Shop By Sport,32.84,27.07
+1071,Electronics Item 1,Electronics,183.86,146.58
+1072,Electronics Item 2,Electronics,210.36,174.37
+1073,Electronics Item 3,Electronics,149.98,112.92
+1074,Electronics Item 4,Electronics,227.68,184.97
+1075,Electronics Item 5,Electronics,190.76,104.96
+1076,Electronics Item 6,Electronics,193.02,130.9
+1077,Electronics Item 7,Electronics,326.76,262.77
+1078,Electronics Item 8,Electronics,182.07,114.05
+1079,Electronics Item 9,Electronics,248.5,143.95
+1080,Golf Apparel Item 1,Golf Apparel,20.74,16.4
+1081,Golf Apparel Item 2,Golf Apparel,66.22,44.51
+1082,Golf Apparel Item 3,Golf Apparel,17.02,9.68
+1083,Golf Apparel Item 4,Golf Apparel,40.99,24.39
+1084,Golf Apparel Item 5,Golf Apparel,18.16,10.79
+1085,Golf Apparel Item 6,Golf Apparel,30.25,20.37
+1086,Golf Apparel Item 7,Golf Apparel,66.65,50.54
+1087,Accessories Item 1,Accessories,34.61,21.24
+1088,Accessories Item 2,Accessories,16.94,10.48
+1089,Accessories Item 3,Accessories,24.02,15.19
+1090,Accessories Item 4,Accessories,24.11,17.99
+1091,Accessories Item 5,Accessories,15.94,8.89
+1092,Accessories Item 6,Accessories,21.29,17.85
+1093,Accessories Item 7,Accessories,20.36,11.79
+1094,Accessories Item 8,Accessories,27.73,19.05
+1095,Trade-In Item 1,Trade-In,19.56,11.29
+1096,Trade-In Item 2,Trade-In,14.44,11.55
+1097,Trade-In Item 3,Trade-In,54.98,41.52
+1098,Trade-In Item 4,Trade-In,9.16,7.31
+1099,Trade-In Item 5,Trade-In,28.49,22.07
+1100,Trade-In Item 6,Trade-In,19.1,14.16
+1101,Trade-In Item 7,Trade-In,18.57,15.54
+1102,Trade-In Item 8,Trade-In,35.89,29.79
+1103,Girls' Apparel Item 1,Girls' Apparel,26.91,16.37
+1104,Girls' Apparel Item 2,Girls' Apparel,21.34,11.95
+1105,Girls' Apparel Item 3,Girls' Apparel,48.81,30.66
+1106,Girls' Apparel Item 4,Girls' Apparel,51.86,42.34
+1107,Girls' Apparel Item 5,Girls' Apparel,32.45,20.75
+1108,Girls' Apparel Item 6,Girls' Apparel,38.43,21.84
+1109,Girls' Apparel Item 7,Girls' Apparel,15.77,13.12
+1110,Girls' Apparel Item 8,Girls' Apparel,33.39,22.5
+1111,Girls' Apparel Item 9,Girls' Apparel,39.52,23.0
